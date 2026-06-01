@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+input{
+    padding: 8px;
+    border-radius: 30px;
+}
+button{
+    margin: 5px;
+    border-radius: 10px;
+    background-color: rgb(255, 206, 132);
+}
+div{
+    width: 100%;
+    display: flex;
+}
+span{
+    margin: 10px 0;
+}
